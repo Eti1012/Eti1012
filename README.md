@@ -32,8 +32,9 @@
   </a>
 </p>
 
-### 🛠️ Languages and Tools
+
 ### 💻 Programming Languages
+
 <p align="left">
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
     <img 
@@ -68,6 +69,68 @@
     <img
       src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg"
       alt="Pandas"
+      width="40"
+      height="40"
+    />
+  </a>
+      <a href="https://numpy.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg"
+      alt="NumPy"
+      width="40"
+      height="40"
+    />
+  </a>
+
+  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg"
+      alt="Matplotlib"
+      width="40"
+      height="40"
+    />
+  </a>
+
+  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg"
+      alt="Seaborn"
+      width="80"
+      height="40"
+    />
+  </a>
+
+  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg"
+      alt="Scikit-learn"
+      width="40"
+      height="40"
+    />
+  </a>
+
+  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg"
+      alt="TensorFlow"
+      width="40"
+      height="40"
+    />
+  </a>
+
+  <a href="https://jupyter.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg"
+      alt="Jupyter Notebook"
+      width="40"
+      height="40"
+    />
+  </a>
+
+  <a href="https://colab.research.google.com/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecolab/googlecolab-original.svg"
+      alt="Google Colab"
       width="40"
       height="40"
     />
