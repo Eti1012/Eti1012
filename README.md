@@ -147,30 +147,29 @@
 
 ## 🛠️ Languages & Tools
 
-### 👩‍💻 Programming Languages
+### 💻 Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=c,cpp,python](https://skillicons.dev/icons?i=c,cpp,python)" /> \</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="45" height="45"/> \</p>
 
 ### 📊 Data Science & Machine Learning
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg)" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg)" width="48" height="48"/> \</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg)" width="45" height="45"/> \</p>
 
 ### 🌐 Web Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react,tailwind,nodejs](https://skillicons.dev/icons?i=html,css,javascript,react,tailwind,nodejs)" />
-\</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg)" width="45" height="45"/> \</p>
 
 ### 🗄️ Database
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgresql](https://skillicons.dev/icons?i=mysql,postgresql)" />
-\</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" width="45" height="45"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)" width="45" height="45"/> \</p>
 
 ### ⚙️ Tools & Platforms
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter](https://skillicons.dev/icons?i=git,github,vscode,jupyter)" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="45" height="45"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="45" height="45"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" width="45" height="45"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg)" width="45" height="45"/>
 \</p>
 
 
@@ -182,15 +181,7 @@
   <img
     src="https://github-readme-stats.vercel.app/api?username=eti1012&show_icons=true&theme=default"
     alt="GitHub Stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=eti1012&layout=compact&theme=default"
-    alt="Top Languages"
-  />
-</p>
+  
 
 
 
