@@ -62,6 +62,17 @@
     />
   </a>
   </p>
+  ### 📊 Data Science & Machine Learning
+  <p align="left">
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg"
+      alt="Pandas"
+      width="40"
+      height="40"
+    />
+  </a>
+     </p>
   ### 🌐 Web Development
   <p>
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
