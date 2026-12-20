@@ -61,7 +61,9 @@
       height="40"
     />
   </a>
+  </p>
   ### 🌐 Web Development
+  <p>
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
     <img 
       src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" 
@@ -107,15 +109,9 @@
     />
   </a>
 
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img 
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" 
-      alt="Node.js" 
-      width="40" 
-      height="40"
-    />
-  </a>
+  </p>
 ### 🗄️ Database
+<p>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img 
       src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" 
@@ -125,23 +121,7 @@
     />
   </a>
 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img 
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" 
-      alt="Git" 
-      width="40" 
-      height="40"
-    />
-  </a>
-
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img 
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" 
-      alt="GitHub" 
-      width="40" 
-      height="40"
-    />
-  </a>
+  
 </p>
 
 
