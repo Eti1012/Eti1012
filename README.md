@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sumaiya Akter Eti</h1>
+<h1 align="center">Hi 👋, I'm Sumiya Akter Eti</h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=eti1012&label=Profile%20views&color=0e75b6&style=flat" alt="eti1012" />
@@ -143,6 +143,37 @@
     />
   </a>
 </p>
+
+
+## 🛠️ Languages & Tools
+
+### 👩‍💻 Programming Languages
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=c,cpp,python](https://skillicons.dev/icons?i=c,cpp,python)" /> \</p>
+
+### 📊 Data Science & Machine Learning
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg)" width="48" height="48"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg)" width="48" height="48"/> \</p>
+
+### 🌐 Web Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react,tailwind,nodejs](https://skillicons.dev/icons?i=html,css,javascript,react,tailwind,nodejs)" />
+\</p>
+
+### 🗄️ Database
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgresql](https://skillicons.dev/icons?i=mysql,postgresql)" />
+\</p>
+
+### ⚙️ Tools & Platforms
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter](https://skillicons.dev/icons?i=git,github,vscode,jupyter)" />
+\</p>
+
+
 
 
 ## 📊 GitHub Stats
