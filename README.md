@@ -63,7 +63,8 @@
     />
   </a>
   </p>
-  ### 📊 Data Science & Machine Learning
+ <h3>### 📊 Data Science & Machine Learning</h3> 
+  
   <p align="left">
   <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
     <img
@@ -136,7 +137,7 @@
     />
   </a>
      </p>
-  ### 🌐 Web Development
+  <h3>### 🌐 Web Development</h3>
   <p>
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
     <img 
@@ -184,7 +185,7 @@
   </a>
 
   </p>
-### 🗄️ Database
+<h3>### 🗄️ Database</h3>
 <p>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img 
@@ -209,6 +210,8 @@
     src="https://github-readme-stats.vercel.app/api?username=eti1012&show_icons=true&theme=default"
     alt="GitHub Stats"
   
+  />
+</p>
 
 
 
